@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en" data-theme="latte">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+
+    <title>Pastel Brew Café</title>
+
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="#top" aria-label="Pastel Brew Café">
+          <span class="brand__mark" aria-hidden="true">PB</span>
+          <span class="brand__name">Pastel Brew</span>
+        </a>
+
+        <button class="nav__toggle" id="navToggle" type="button" aria-controls="navMenu" aria-expanded="false">
+          <span class="sr-only">Open menu</span>
+          <span aria-hidden="true" class="hamburger"></span>
+        </button>
+
+        <div class="nav__menu" id="navMenu">
+          <ul class="nav__links" role="list">
+            <li><a class="nav__link" href="#about">About</a></li>
+            <li><a class="nav__link" href="#menu">Menu</a></li>
+            <li><a class="nav__link" href="#featured">Barista's Choice</a></li>
+            <li><a class="nav__link" href="#testimonials">Testimonials</a></li>
+            <li><a class="nav__link" href="#gallery">Gallery</a></li>
+            <li><a class="nav__link" href="#contact">Contact</a></li>
+          </ul>
+
+          <div class="nav__actions">
+            <label class="theme" for="themeSelect">
+              <span class="theme__label">Theme</span>
+              <select class="theme__select" id="themeSelect" name="theme">
+                <option value="latte">Latte</option>
+                <option value="matcha">Matcha</option>
+                <option value="mocha">Mocha</option>
+              </select>
+            </label>
+
+            <a class="btn btn--primary" href="#contact">Contact now</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="Hero">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="container hero__content">
+          <p class="pill" data-animate="fade-in">Sustainable beans • Seasonal bakes • Slow mornings</p>
+
+          <h1 class="hero__title" data-animate="slide-up">
+            A modern café with
+            <span class="hero__title-accent">soft pastel</span>
+            comfort.
+          </h1>
+
+          <p class="hero__subtitle" data-animate="slide-up" data-delay="120">
+            Small-batch roasting, airy desserts, and matcha moments—crafted with calm, served with warmth.
+          </p>
+
+          <div class="hero__cta" data-animate="slide-up" data-delay="240">
+            <a class="btn btn--primary" href="#menu">View Menu</a>
+            <a class="btn btn--ghost" href="#featured">Barista's Choice</a>
+          </div>
+
+          <div class="hero__stats" data-animate="fade-in" data-delay="320">
+            <div class="stat">
+              <p class="stat__value">Single-origin</p>
+              <p class="stat__label">Rotating micro-lots</p>
+            </div>
+            <div class="stat">
+              <p class="stat__value">House-made</p>
+              <p class="stat__label">Bakes daily at 6AM</p>
+            </div>
+            <div class="stat">
+              <p class="stat__value">Calm vibes</p>
+              <p class="stat__label">Soft music + sunlight</p>
+            </div>
+          </div>
+        </div>
+      </section>
+ <br>
+ <br>
+ <br>
+ <br>
+ <br>
+      <section class="section" id="about" aria-label="About">
+        <div class="container grid grid--2">
+          <div class="card card--glass" data-animate="slide-up">
+            <h2 class="h2">About the Café</h2>
+            <p>
+              Pastel Brew is a small neighborhood café established by Murali & inspired by modern coffee culture: thoughtful sourcing, precise brewing,
+              and a menu that celebrates slow rituals.
+            </p>
+            <p>
+              Our espresso rotates through fruity naturals and chocolatey washed lots. Our teas are steeped with intention.
+              Our desserts are light, whimsical, and made to pair.
+            </p>
+            <ul class="bullets" role="list">
+              <li>Ethically sourced beans + seasonal specials</li>
+              <li>Cozy seating, outlets, and warm lighting</li>
+              <li>Quiet mornings, lively afternoons</li>
+            </ul>
+          </div>
+
+          <div class="about__panel" data-animate="fade-in" aria-hidden="true">
+            <div class="about__image">
+              <img src="assets/img/gallery-2.png" alt="" loading="lazy" />
+            </div>
+            <div class="about__image about__image--small">
+              <img src="assets/img/gallery-5.png" alt="" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tint" id="menu" aria-label="Menu">
+        <div class="container">
+          <header class="section__header" data-animate="slide-up">
+            <h2 class="h2">Menu</h2>
+            <p class="muted">Tap a category to explore. Every item includes origin notes and how it's prepared.</p>
+          </header>
+
+          <div class="tabs" data-animate="fade-in">
+            <div class="tabs__list" role="tablist" aria-label="Menu categories">
+              <button class="tab is-active" type="button" role="tab" aria-selected="true" aria-controls="panel-coffee" id="tab-coffee" data-tab="coffee">
+                Coffee
+              </button>
+              <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-tea" id="tab-tea" data-tab="tea">
+                Tea
+              </button>
+              <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-desserts" id="tab-desserts" data-tab="desserts">
+                Desserts
+              </button>
+              <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-breakfast" id="tab-breakfast" data-tab="breakfast">
+                Breakfast
+              </button>
+              <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="panel-specials" id="tab-specials" data-tab="specials">
+                Specials
+              </button>
+            </div>
+
+            <div class="tabs__panels">
+              <div class="panel is-active" role="tabpanel" tabindex="0" id="panel-coffee" aria-labelledby="tab-coffee">
+                <div class="cards">
+                  <article class="menu-card" data-category="coffee">
+                    <h3 class="menu-card__title">Lavender Honey Latte</h3>
+                    <p class="menu-card__meta"><span>₹575.5</span> • <span>House latte</span></p>
+                    <p class="menu-card__desc">
+                      Espresso from a washed Ethiopian lot—floral and citrusy—paired with steamed oat milk, a whisper of
+                      culinary lavender, and raw honey.
+                    </p>
+                  </article>
+                  <article class="menu-card" data-category="coffee">
+                    <h3 class="menu-card__title">Cortado (Artisanal)</h3>
+                    <p class="menu-card__meta"><span>₹450.5</span> • <span>2oz espresso + 2oz milk</span></p>
+                    <p class="menu-card__desc">
+                      A balanced pour: dense crema with silky microfoam. We use a medium roast from Colombia—caramel, cocoa,
+                      and a clean finish.
+                    </p>
+                  </article>
+                  <article class="menu-card" data-category="coffee">
+                    <h3 class="menu-card__title">Pour-Over: Single Origin</h3>
+                    <p class="menu-card__meta"><span>₹625.5</span> • <span>Hand-brewed</span></p>
+                    <p class="menu-card__desc">
+                      Brewed to highlight terroir. Expect bright berry notes on naturals, or chocolate-almond depth on washed
+                      lots—served with a tasting card.
+                    </p>
+                  </article>
+                  <article class="menu-card" data-category="coffee">
+                    <h3 class="menu-card__title">Cold Brew (12h Steep)</h3>
+                    <p class="menu-card__meta"><span>₹525.5</span> • <span>Slow extracted</span></p>
+                    <p class="menu-card__desc">
+                      Coarsely ground and steeped overnight for a velvety body. Our blend leans chocolatey with low acidity—
+                      crisp, smooth, and refreshing.
+                    </p>
+                  </article>
+                </div>
+              </div>
+
+              <div class="panel" role="tabpanel" tabindex="0" id="panel-tea" aria-labelledby="tab-tea" hidden>
+                <div class="cards">
+                  <article class="menu-card" data-category="tea">
+                    <h3 class="menu-card__title">Ceremonial Matcha</h3>
+                    <p class="menu-card__meta"><span>₹595.5</span> • <span>Whisked</span></p>
+                    <p class="menu-card__desc">
+                      Stone-ground green tea from Uji, Japan. Creamy, umami-rich, and bright. Served traditionally or as a
+                      matcha latte.
+                    </p>
+                  </article>
+                  <article class="menu-card" data-category="tea">
+                    <h3 class="menu-card__title">Jasmine Pearl Green Tea</h3>
+                    <p class="menu-card__meta"><span>₹450.5</span> • <span>Gentle steep</span></p>
+                    <p class="menu-card__desc">
+                      Hand-rolled pearls scented with jasmine blossoms. Light, aromatic, and clean—perfect for a calm
+                      afternoon.
+                    </p>
+                  </article>
+                  <article class="menu-card" data-category="tea">
+                    <h3 class="menu-card__title">Hojicha Oat Latte</h3>
+                    <p class="menu-card__meta"><span>₹575.5</span> • <span>Roasted tea</span></p>
+                    <p class="menu-card__desc">
+                      Japanese roasted green tea with a toasted, nutty aroma. Paired with oat milk for a cozy, café-style
+                      comfort cup.
+                    </p>
+                  </article>
+                </div>
+              </div>
+
+              <div class="panel" role="tabpanel" tabindex="0" id="panel-desserts" aria-labelledby="tab-desserts" hidden>
+                <div class="cards">
+                  <article class="menu-card" data-category="desserts">
+                    <h3 class="menu-card__title">Rosewater Pistachio Tart</h3>
+                    <p class="menu-card__meta"><span>₹650.5</span> • <span>Buttery crust</span></p>
+                    <p class="menu-card__desc">
+                      A silky pistachio cream with a delicate rosewater finish—an elegant nod to Middle Eastern pastry
+                      traditions.
+                    </p>
+                  </article>
+                  <article class="menu-card" data-category="desserts">
+                    <h3 class="menu-card__title">Vanilla Bean Cloud Roll</h3>
+                    <p class="menu-card__meta"><span>₹625.5</span> • <span>Light sponge</span></p>
+                    <p class="menu-card__desc">
+                      Soft chiffon sponge rolled with vanilla bean mascarpone. Airy, gentle sweetness—made to pair with a
+                      bright pour-over.
+                    </p>
+                  </article>
+                  <article class="menu-card" data-category="desserts">
+                    <h3 class="menu-card__title">Salted Caramel Mochi</h3>
+                    <p class="menu-card__meta"><span>₹525.5</span> • <span>Chewy + soft</span></p>
+                    <p class="menu-card__desc">
+                      A modern twist on Japanese mochi: pillowy rice dough filled with salted caramel cream—sweet, balanced,
+                      and satisfying.
+                    </p>
+                  </article>
+                </div>
+              </div>
+
+              <div class="panel" role="tabpanel" tabindex="0" id="panel-breakfast" aria-labelledby="tab-breakfast" hidden>
+                <div class="cards">
+                  <article class="menu-card" data-category="breakfast">
+                    <h3 class="menu-card__title">Sage & Egg Breakfast Brioche</h3>
+                    <p class="menu-card__meta"><span>₹795.5</span> • <span>Warm + buttery</span></p>
+                    <p class="menu-card__desc">
+                      Fluffy eggs folded with herbs, layered on toasted brioche with a light aioli. Comfort-forward, café
+                      classic.
+                    </p>
+                  </article>
+                  <article class="menu-card" data-category="breakfast">
+                    <h3 class="menu-card__title">Avocado Toast (Pastel Greens)</h3>
+                    <p class="menu-card__meta"><span>₹850.5</span> • <span>Seasonal toppings</span></p>
+                    <p class="menu-card__desc">
+                      Smashed avocado with lemon and sea salt on sourdough, finished with microgreens and chili flakes for a
+                      gentle kick.
+                    </p>
+                  </article>
+                  <article class="menu-card" data-category="breakfast">
+                    <h3 class="menu-card__title">Overnight Oats: Blush Berry</h3>
+                    <p class="menu-card__meta"><span>₹675.5</span> • <span>Chilled</span></p>
+                    <p class="menu-card__desc">
+                      Oats soaked in vanilla oat milk, topped with blush berries and toasted almonds—bright, creamy, and
+                      naturally sweet.
+                    </p>
+                  </article>
+                </div>
+              </div>
+
+              <div class="panel" role="tabpanel" tabindex="0" id="panel-specials" aria-labelledby="tab-specials" hidden>
+                <div class="cards">
+                  <article class="menu-card" data-category="specials">
+                    <h3 class="menu-card__title">Saffron Cardamom Latte</h3>
+                    <p class="menu-card__meta"><span>₹650.5</span> • <span>Seasonal</span></p>
+                    <p class="menu-card__desc">
+                      Espresso with saffron-steeped milk and a cardamom finish—warm spice, floral sweetness, and a luxurious
+                      aroma.
+                    </p>
+                  </article>
+                  <article class="menu-card" data-category="specials">
+                    <h3 class="menu-card__title">Brown Sugar Shaken Espresso</h3>
+                    <p class="menu-card__meta"><span>₹625.5</span> • <span>Iced</span></p>
+                    <p class="menu-card__desc">
+                      Fresh espresso shaken with brown sugar and ice for a silky foam, then topped with a splash of oat milk.
+                      Bold, crisp, and energizing.
+                    </p>
+                  </article>
+                  <article class="menu-card" data-category="specials">
+                    <h3 class="menu-card__title">Citrus Blossom Tonic</h3>
+                    <p class="menu-card__meta"><span>₹595.5</span> • <span>Zero-proof</span></p>
+                    <p class="menu-card__desc">
+                      Sparkling tonic with orange blossom and citrus peel—bright, elegant, and refreshing. A sunny sip for any
+                      time of day.
+                    </p>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="featured" aria-label="Featured items">
+        <div class="container">
+          <header class="section__header" data-animate="slide-up">
+            <h2 class="h2">Barista's Choice</h2>
+            <p class="muted">A few favorites we're proud of—crafted for balance, aroma, and a little magic.</p>
+          </header>
+
+          <div class="feature" data-animate="fade-in">
+            <article class="feature-card">
+              <span class="badge">Featured</span>
+              <h3 class="feature-card__title">Signature Latte Flight</h3>
+              <p class="feature-card__desc">
+                Three mini lattes: lavender honey, toasted vanilla, and matcha cream. Perfect for tasting and sharing.
+              </p>
+              <p class="feature-card__meta">₹109.5</p>
+            </article>
+            <article class="feature-card">
+              <span class="badge">Seasonal</span>
+              <h3 class="feature-card__title">Pistachio Rose Affogato</h3>
+              <p class="feature-card__desc">
+                Vanilla gelato with espresso poured tableside, finished with pistachio dust and a rosewater mist.
+              </p>
+              <p class="feature-card__meta">₹895.5</p>
+            </article>
+            <article class="feature-card">
+              <span class="badge">New</span>
+              <h3 class="feature-card__title">Sage Morning Toast Set</h3>
+              <p class="feature-card__desc">
+                Brioche toast with herb eggs plus a small pour-over—made for slow starts and soft playlists.
+              </p>
+              <p class="feature-card__meta">₹1250.5</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tint" id="testimonials" aria-label="Testimonials">
+        <div class="container">
+          <header class="section__header" data-animate="slide-up">
+            <h2 class="h2">Testimonials</h2>
+            <p class="muted">Little notes from regulars (and first-timers).</p>
+          </header>
+
+          <div class="testimonials" data-animate="fade-in">
+            <figure class="quote">
+              <blockquote>
+                "The matcha is the smoothest I've had outside Japan. It tastes like calm."
+              </blockquote>
+              <figcaption>— Aayush B.</figcaption>
+            </figure>
+            <figure class="quote">
+              <blockquote>
+                "Their pour-over comes with tasting notes, and the lavender latte is dreamy without being too sweet."
+              </blockquote>
+              <figcaption>— Chetany B.</figcaption>
+            </figure>
+            <figure class="quote">
+              <blockquote>
+                "Pastel Brew feels like a mini escape—soft lighting, cozy music, and pastries that actually pair with coffee."
+              </blockquote>
+              <figcaption>— Krishna S.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="gallery" aria-label="Gallery">
+        <div class="container">
+          <header class="section__header" data-animate="slide-up">
+            <h2 class="h2">Gallery</h2>
+            <p class="muted">A peek at our pastel corner of the city.</p>
+          </header>
+
+          <div class="gallery" data-animate="fade-in">
+            <img class="gallery__img" src="assets/img/gallery-1.png" alt="A latte art close-up" loading="lazy" />
+            <img class="gallery__img" src="assets/img/gallery-2.png" alt="Soft café interior seating" loading="lazy" />
+            <img class="gallery__img" src="assets/img/gallery-3.png" alt="Dessert display" loading="lazy" />
+            <img class="gallery__img" src="assets/img/gallery-4.png" alt="Pour-over brewing" loading="lazy" />
+            <img class="gallery__img" src="assets/img/gallery-5.png" alt="Matcha preparation" loading="lazy" />
+            <img class="gallery__img" src="assets/img/gallery-6.png" alt="Breakfast toast" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tint" id="contact" aria-label="Contact and location">
+        <div class="container grid grid--2">
+          <div class="card" data-animate="slide-up">
+            <h2 class="h2">Contact & Location</h2>
+            <p class="muted">Front-end form only — use it to preview the experience.</p>
+
+            <div class="info">
+              <div class="info__row">
+                <h3 class="h3">Address</h3>
+                <p>H-Block, Amity University, sector-125, Noida</p>
+              </div>
+              <div class="info__row">
+                <h3 class="h3">Hours</h3>
+                <p>
+                  Mon–Fri: 7:00 AM – 6:00 PM<br />
+                  Sat–Sun: 8:00 AM – 7:00 PM
+                </p>
+              </div>
+            </div>
+
+            <div class="social" aria-label="Social links">
+              <a class="icon-link" href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm10 2H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm-5 4a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.2-2.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"
+                  />
+                </svg>
+              </a>
+              <a class="icon-link" href="#" aria-label="X">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M18.9 2H22l-6.8 7.8L23 22h-6.6l-5.2-6.7L5.3 22H2l7.3-8.4L1 2h6.8l4.7 6.1L18.9 2zm-1.2 18h1.7L6.9 4H5.1l12.6 16z"
+                  />
+                </svg>
+              </a>
+              <a class="icon-link" href="#" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    d="M21.6 7.2a3 3 0 0 0-2.1-2.1C17.8 4.6 12 4.6 12 4.6s-5.8 0-7.5.5a3 3 0 0 0-2.1 2.1A31 31 0 0 0 2 12a31 31 0 0 0 .4 4.8 3 3 0 0 0 2.1 2.1c1.7.5 7.5.5 7.5.5s5.8 0 7.5-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22 12a31 31 0 0 0-.4-4.8zM10 15.5v-7l6 3.5-6 3.5z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="card card--glass" data-animate="fade-in">
+  <h3 class="h2">Get in Touch</h3>
+  <p class="muted">
+    This is a front-end demo café website.  
+    No forms or data collection are used.
+  </p>
+
+  <div class="info">
+    <div class="info__row">
+      <h3 class="h3">Phone</h3>
+      <p>+91 98765 43210</p>
+    </div>
+
+    <div class="info__row">
+      <h3 class="h3">Email</h3>
+      <p>hello@pastelbrew.cafe</p>
+    </div>
+
+    <div class="info__row">
+      <h3 class="h3">Visit Us</h3>
+      <p>Drop by for a warm cup and calm vibes ☕</p>
+    </div>
+  </div>
+
+  <a href="#gallery" class="btn btn--primary" style="margin-top: 1rem; display: inline-block;">
+    Explore the Café
+  </a>
+</div>
+
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="footer__copy">© <span id="year"></span> Pastel Brew Café. Made with vanilla HTML/CSS/JS.</p>
+        <a class="footer__top" href="#top">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>
